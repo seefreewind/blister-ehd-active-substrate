@@ -1,0 +1,9 @@
+{
+  "description": "SHA256 of included frozen data; regenerated for release.",
+  "artifacts": {
+    "unified_closure_fits.json": {
+      "sha256": "248fea48dd61d386190f88e90d457dd4e95d531c6b073802f27634e04459a087",
+      "size_bytes": 3078
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "description": "SHA256 of included frozen data; regenerated for release.",
+  "artifacts": {
+    "verification_results.json": {
+      "sha256": "f01d9a4b050f376cb148b122fe3db6290f13d0491a5dd9229b0bd9bcce0b2bbc",
+      "size_bytes": 6638
+    },
+    "verification_summary.csv": {
+      "sha256": "c0d2f2329ae1e5ca665d50556bfdbe34d04864602d6c5cb5bb27e52eea18f81e",
+      "size_bytes": 302
+    },
+    "m2_adhesion_sweep.csv": {
+      "sha256": "91d4a26b1ff311e064cea5189223bdc4ad64638ca35f17ed98b13eda2a5110d3",
+      "size_bytes": 1941
+    },
+    "m2_adhesion_sweep.json": {
+      "sha256": "4ba57060ee429678a5fa91cf5a8f00e3e569d507ded3464d32a1379aaef8c671",
+      "size_bytes": 4043
+    },
+    "m3_hydraulic_isolation.csv": {
+      "sha256": "48b5801f66edaf7f91d28c18e4bcd16fbbfcd93a61d8f528507a3039437ec3b2",
+      "size_bytes": 31863
+    },
+    "m3_hydraulic_isolation.json": {
+      "sha256": "842e3e12e0893fed897ec50013fccce766f1b80b92a482b920525a34f56f838f",
+      "size_bytes": 71096
+    }
+  }
+}

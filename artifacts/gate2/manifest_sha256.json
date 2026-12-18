@@ -1,0 +1,37 @@
+{
+  "description": "SHA256 of included frozen data; regenerated for release.",
+  "artifacts": {
+    "m3_spillover_bl.csv": {
+      "sha256": "3aeeb747a41dc921a9b3a44dccfb16d9a66f24a6107845d99c558fd045433b8e",
+      "size_bytes": 2701
+    },
+    "m3_spillover_bl.json": {
+      "sha256": "99bee19aea327c49b841bf0522a06dc58bab49dece9c22ec4ded71fcbf46494f",
+      "size_bytes": 6385
+    },
+    "m5_azimuthal_stability.csv": {
+      "sha256": "2e7479e1a59c9950a0381df5bf3bea5dad79410ae7bc34fcaa966b40e30835bf",
+      "size_bytes": 4213
+    },
+    "m5_azimuthal_stability.json": {
+      "sha256": "d89cc91ee04c1073ed9116f55f9f9770a40489fe2d147134323dc1d0f24b158d",
+      "size_bytes": 9239
+    },
+    "clinical_ophthalmic_mapping.csv": {
+      "sha256": "eaebb241d4da9b30f3e4d19027a92b740ab8579603ce0c1c218d0719a293ef02",
+      "size_bytes": 1410
+    },
+    "clinical_ophthalmic_mapping.json": {
+      "sha256": "d7f3acadfa90b1cd3854510481e1ad2f52e81e4b4425291789ef98634cbbe374",
+      "size_bytes": 2353
+    },
+    "m4a_steady_states.csv": {
+      "sha256": "51f9056bf5ba3f25c2d56510a5ff042ef8628f04278ba77badaea18412154745",
+      "size_bytes": 9028
+    },
+    "m4a_steady_states.json": {
+      "sha256": "dc0c318bd1de073fcdd8db48780cddd93b4339a3bb3955acde1b9bb2675b172d",
+      "size_bytes": 22601
+    }
+  }
+}

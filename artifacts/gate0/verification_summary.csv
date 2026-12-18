@@ -1,0 +1,6 @@
+check,pass,key_metric
+1_operator_O_dr2,True,"min_order_L=2.000, min_order_L2=1.957"
+2_mass_conservation,True,"M0=7.93e-16, M2=1.20e-11"
+3_mesh_and_dt_conv,True,"t90_400v800=0.017%, dt_half=0.000%"
+4_m0_passive_limits,True,"H_exp=-0.193, R_exp=0.098"
+5_epsilon_convergence,True,1e-2_vs_2e-3=1.11%

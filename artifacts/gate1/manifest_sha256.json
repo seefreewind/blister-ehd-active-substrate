@@ -1,0 +1,53 @@
+{
+  "description": "SHA256 of included frozen data; regenerated for release.",
+  "artifacts": {
+    "m2_turnover.csv": {
+      "sha256": "c89ba83861d36341966b9e944bc8a63f1a6a0181eff79fda40a5cde12a61af2b",
+      "size_bytes": 5277
+    },
+    "m2_turnover.json": {
+      "sha256": "a19b958ffad1bcf7a862fa0cab0bf58ab1d01454c1ac4869f7682cfeb22028a3",
+      "size_bytes": 12824
+    },
+    "m2_closure_exponents.csv": {
+      "sha256": "8d613a91f80ed5e500e9b11b1496be3937d35b2ed89691af423ada937c88a31e",
+      "size_bytes": 1065
+    },
+    "m2_closure_exponents.json": {
+      "sha256": "de6f90766c92987d61d6d53fd89b051a0f2cdbfeb55131e55c2998ebe3da6893",
+      "size_bytes": 2141
+    },
+    "m3_modelA_n_theorem.csv": {
+      "sha256": "6bcdb6a934c655220f4e1b39f310fd03c6aa08170fb493abc4391ad7c70921e0",
+      "size_bytes": 7819
+    },
+    "m3_modelA_n_theorem.json": {
+      "sha256": "c3a3c868508e735c99fdcf780e55c995d90aefb5ea8b18fd065719dee1f0e1f1",
+      "size_bytes": 22048
+    },
+    "m3_reversal_sweeps.csv": {
+      "sha256": "3da7cedeac2764b2bea9a3044be73ac10383de68d24ad956655b7c0d2ccf1671",
+      "size_bytes": 55966
+    },
+    "m3_reversal_sweeps.json": {
+      "sha256": "3ebc2e3b4849ce7004b0922515d6d8b081a12908c83833f57e9bdca4af9200f0",
+      "size_bytes": 152616
+    },
+    "m3_eps_and_rd_sensitivity.csv": {
+      "sha256": "646b6c32edf867ab95cdee85fe05a4bf6184034ecb1b34413f10f594414ad217",
+      "size_bytes": 22946
+    },
+    "m3_eps_and_rd_sensitivity.json": {
+      "sha256": "1ebc12f857bc197a4b0d7c2432e1d46bba05043b7986b5807dc6a32c430251ba",
+      "size_bytes": 64508
+    },
+    "m4b_osmotic_arrest.csv": {
+      "sha256": "237c89fa8d82e575aebf848f05d8bc77a1036f58dfe528fdd43439f35e1b1fd0",
+      "size_bytes": 6372
+    },
+    "m4b_osmotic_arrest.json": {
+      "sha256": "1777b595da62343ef34922906e8424aaef839be84d65fc236164c334d3cbda72",
+      "size_bytes": 16054
+    }
+  }
+}

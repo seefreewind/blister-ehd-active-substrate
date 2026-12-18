@@ -1,0 +1,39 @@
+{
+  "title": "blister_ehd: Axisymmetric elastohydrodynamic lubrication solver and simulation dataset for active-substrate elastic blister drainage",
+  "upload_type": "software",
+  "description": "Python finite-volume solver, verification tests, reproduction scripts and frozen numerical datasets accompanying Drainage, arrest and re-adhesion of fluid-filled elastic blisters over actively absorbing substrates. Code: MIT; simulation data: CC BY 4.0. See README for installation, reproduction and data provenance.",
+  "creators": [
+    {
+      "name": "Zha, Yi",
+      "affiliation": "The Second Affiliated Hospital and Yuying Children's Hospital of Wenzhou Medical University"
+    },
+    {
+      "name": "Chen, Jieling",
+      "affiliation": "The Second Affiliated Hospital and Yuying Children's Hospital of Wenzhou Medical University"
+    },
+    {
+      "name": "Wu, Shuting",
+      "affiliation": "Wenzhou Medical University"
+    },
+    {
+      "name": "Li, Yimeng",
+      "affiliation": "Wenzhou Medical University"
+    },
+    {
+      "name": "Zhang, Yu",
+      "affiliation": "The Second Affiliated Hospital and Yuying Children's Hospital of Wenzhou Medical University",
+      "orcid": "0000-0001-8579-3692"
+    }
+  ],
+  "version": "1.0.0",
+  "license": "MIT",
+  "keywords": [
+    "elastohydrodynamic lubrication",
+    "elastic blisters",
+    "active absorption",
+    "adhesion",
+    "osmotic arrest",
+    "subretinal fluid",
+    "finite-volume method"
+  ]
+}
